@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>내 샤프트 찾기 | 엠골프피팅</title>
+<meta name="description" content="골프 드라이버 샤프트 추천 페이지 시안. 비거리, 스윙, 공 높이, 지금 쓰는 샤프트 무게를 고르면 페루가 샤프트 25종에서 후보를 세 개까지 보여 준다. 짙은 녹색과 금색, 깔끔한 고딕 글씨. 샤프트 피팅 자가진단, 샤프트 고르기.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="draft">시안 · 추천 기준은 피터 검토 전입니다</p>
+<header>
+  <p class="shop">엠골프피팅 <span>페루가 온라인 공식 판매처</span></p>
+  <h1>내 스윙에 맞는<br>샤프트를 찾습니다</h1>
+  <p class="lead">몇 가지만 고르면 페루가 드라이버 샤프트 25종에서 후보를 세 개까지 골라 드립니다.</p>
+  <svg class="shaft" viewBox="0 0 600 24" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d6ff8f"/><stop offset=".35" stop-color="#93f03b"/><stop offset="1" stop-color="#3f7d12"/></linearGradient>
+    <linearGradient id="k" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#59655f"/><stop offset=".4" stop-color="#1b2320"/><stop offset="1" stop-color="#050807"/></linearGradient></defs>
+    <path d="M0 3 L420 6.5 L420 17.5 L0 21Z" fill="url(#g)"/><path d="M420 6.5 L600 8.5 L600 15.5 L420 17.5Z" fill="url(#k)"/>
+    <path d="M414 6.4 h5 v11.2 h-5Z M426 6.6 h2 v10.8 h-2Z" fill="#c9a85c"/>
+  </svg>
+</header>
+<main>
+  <form id="form" novalidate></form>
+  <section id="result" tabindex="-1" aria-live="polite" hidden></section>
+</main>
+<footer>
+  <p>엠골프피팅 · 경기도 이천시 장호원읍 경충대로 144</p>
+  <p>상담 <a href="tel:01077713807">010-7771-3807</a></p>
+  <p>고른 답은 저장되지 않습니다.</p>
+</footer>
+<script src="data.js"></script>
+<script src="rules.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
